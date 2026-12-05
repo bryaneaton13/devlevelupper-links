@@ -1,17 +1,27 @@
-import { MainChannelName } from '@/lib/config';
+import { Channel } from '@/lib/config';
 import { ModeToggle } from './ModeToggle';
+import Link from 'next/link';
 
 export default function Footer() {
   return (
-    <footer className="bg-background rounded-lg shadow m-4">
-      <div className="w-full mx-auto max-w-screen-xl p-3 md:flex md:items-center md:justify-between">
-        <span className="text-sm sm:text-center">
-          <a href="/" className="hover:underline">
-            {MainChannelName}
-          </a>
+    <footer className="flex items-center justify-between pt-2 text-xs text-muted-foreground">
+      <div className="flex items-center gap-3 font-mono">
+        <Link href="/" className="hover:text-foreground transition-colors">
+          {Channel.handle}
+        </Link>
+        <span aria-hidden="true" className="text-border">
+          ·
         </span>
-        <ModeToggle />
+        <Link
+          href="https://github.com/bryaneaton13/devlevelupper-links"
+          target="_blank"
+          rel="noopener noreferrer"
+          className="hover:text-foreground transition-colors"
+        >
+          source ↗
+        </Link>
       </div>
+      <ModeToggle />
     </footer>
   );
 }
