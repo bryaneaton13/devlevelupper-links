@@ -6,7 +6,7 @@ import { Toaster } from 'sonner';
 import { NavMenu } from '@/components/NavMenu';
 import { GeistMono } from 'geist/font/mono';
 import { cn } from '@/lib/utils';
-import { Analytics } from '@vercel/analytics/react';
+import { Analytics } from '@vercel/analytics/next';
 import PlausibleProvider from 'next-plausible';
 
 const silk = Silkscreen({ weight: '400', subsets: ['latin'] });
@@ -25,7 +25,10 @@ export default function RootLayout({
   return (
     <html lang="en" suppressHydrationWarning>
       <body className={cn(silk.className, GeistMono.className)}>
-        <PlausibleProvider selfHosted customDomain="https://plausible.bryaneaton.com" domain="devlevelupper.com">
+        <PlausibleProvider
+          src="https://plausible.bryaneaton.com/js/plausible.js"
+          scriptProps={{ 'data-domain': 'devlevelupper.com' } as React.ScriptHTMLAttributes<HTMLScriptElement>}
+        >
           <ThemeProvider attribute="class" defaultTheme="dark" enableSystem={false} disableTransitionOnChange>
             <NavMenu />
 
