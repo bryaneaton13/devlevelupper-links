@@ -23,7 +23,7 @@ export default function Page() {
     <div className="mx-auto flex min-h-screen w-full max-w-3xl flex-col justify-center px-4 py-10 sm:px-6 sm:py-14">
       <div className="flex flex-col gap-3.5">
         {/* Header Bento Card */}
-        <header className="flex flex-col gap-4 rounded-2xl border border-border bg-card/75 p-5 backdrop-blur-sm sm:flex-row sm:items-center sm:justify-between">
+        <header className="flex flex-col gap-4 rounded-2xl border border-border bg-card/85 p-5 backdrop-blur-md sm:flex-row sm:items-center sm:justify-between">
           <div className="flex items-center gap-3.5">
             <Image
               src="/assets/devlevelupper_logo.png"
@@ -58,7 +58,7 @@ export default function Page() {
         {/* Top Bento Row: Top Videos + Socials */}
         <div className="grid grid-cols-1 gap-3.5 md:grid-cols-[1.25fr_1fr]">
           {/* Start Watching */}
-          <section className="flex flex-col gap-3 rounded-2xl border border-border bg-card/75 p-4 backdrop-blur-sm">
+          <section className="flex flex-col gap-3 rounded-2xl border border-border bg-card/85 p-4 backdrop-blur-md">
             <div className="flex items-center justify-between font-mono text-[11px] uppercase tracking-wider text-muted-foreground">
               <span>Start Watching</span>
               <span>Top Videos</span>
@@ -88,7 +88,7 @@ export default function Page() {
           </section>
 
           {/* Elsewhere / Socials */}
-          <section className="flex flex-col gap-3 rounded-2xl border border-border bg-card/75 p-4 backdrop-blur-sm">
+          <section className="flex flex-col gap-3 rounded-2xl border border-border bg-card/85 p-4 backdrop-blur-md">
             <div className="flex items-center justify-between font-mono text-[11px] uppercase tracking-wider text-muted-foreground">
               <span>Elsewhere</span>
               <span>Socials</span>
@@ -120,7 +120,7 @@ export default function Page() {
         {/* Bottom Bento Row: Playlists & Code + My Setup */}
         <div className="grid grid-cols-1 gap-3.5 md:grid-cols-2">
           {/* Playlists & Code */}
-          <section className="flex flex-col gap-3 rounded-2xl border border-border bg-card/75 p-4 backdrop-blur-sm">
+          <section className="flex flex-col gap-3 rounded-2xl border border-border bg-card/85 p-4 backdrop-blur-md">
             <div className="flex items-center justify-between font-mono text-[11px] uppercase tracking-wider text-muted-foreground">
               <span>Playlists &amp; Code</span>
               <span>Resources</span>
@@ -146,7 +146,7 @@ export default function Page() {
           </section>
 
           {/* My Setup / Affiliates */}
-          <section className="flex flex-col gap-3 rounded-2xl border border-border bg-card/75 p-4 backdrop-blur-sm">
+          <section className="flex flex-col gap-3 rounded-2xl border border-border bg-card/85 p-4 backdrop-blur-md">
             <div className="flex items-center justify-between font-mono text-[11px] uppercase tracking-wider text-muted-foreground">
               <span>My Setup</span>
               <span>Affiliates</span>

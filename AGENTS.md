@@ -8,7 +8,8 @@ Single-page link hub for **DevLevelUpper** (`https://www.devlevelupper.com` / `@
 - `lib/config.ts` — Single source of truth for channel info, featured videos, socials, playlists/repos, and affiliate gear.
 - `app/page.tsx` — Terminal Bento single-page layout.
 - `app/layout.tsx` & `app/globals.css` — Root metadata, Geist fonts, theme variables, analytics.
-- `components/BrandIcons.tsx` & `components/Footer.tsx` — Brand SVGs and footer/theme toggle.
+- `components/BrandIcons.tsx`, `components/Footer.tsx`, `components/LevelUpArrowField.tsx` — Brand SVGs, footer/theme toggle, and interactive mouse-aware yellow arrow background (`LevelUpArrow.tsx` / `public/assets/levelup-arrow.svg`).
+- `app/opengraph-image.tsx` — Dynamic `1200×630` Open Graph social preview card (`next/og`).
 - `app/api/healthcheck/route.ts` — Health endpoint (`{"success":true}`).
 
 ## Commands
